@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "4043caf878fddf77",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb6c528f5e6168e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d06957336e078f7",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Shonen Adventures CC/Shonen Roadmap CC.canvas",
+                "viewState": {
+                  "x": 2716.697486408338,
+                  "y": 1400.6593926057044,
+                  "zoom": -0.3333333333333334
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Shonen Roadmap CC"
+            }
+          },
+          {
+            "id": "52cd21dcbae6f28f",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.12"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.9.12"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "75cdd3f59a9a9464",
+    "type": "split",
+    "children": [
+      {
+        "id": "586e1ccdf4a84be4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dbeade1506dc4acd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8fc2acd380055b62",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2e4c09b45fc82e5a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 270.5
+  },
+  "right": {
+    "id": "68e5e1c59ed0f0c5",
+    "type": "split",
+    "children": [
+      {
+        "id": "3544af16a144c908",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0dfdb2865f2a95bc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Shonen Adventures CC/Shonen Roadmap CC.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Shonen Roadmap CC"
+            }
+          },
+          {
+            "id": "d947bfce8fe98321",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "33633ef679061207",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ef09928c678cab60",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {},
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "workspaces:Manage workspace layouts": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "52cd21dcbae6f28f",
+  "lastOpenFiles": [
+    "Academy City.md",
+    "World Map.canvas",
+    "Shonen Adventures CC/Miscellanous/World-Building.md",
+    "Shonen Adventures CC/Miscellanous/The Insatiable Sandstorm.md",
+    "Shonen Adventures CC/Miscellanous/TLDR.md",
+    "Shonen Adventures CC/Miscellanous/Tokiwadai.md",
+    "Shonen Adventures CC/Miscellanous/Tasks.md",
+    "Shonen Adventures CC/Miscellanous/Schools.md",
+    "Shonen Adventures CC/Miscellanous/Rank.md",
+    "Shonen Adventures CC/Miscellanous/Quests.md",
+    "Shonen Adventures CC/Miscellanous/Others.md",
+    "Shonen Adventures CC/Miscellanous/Prompt.md",
+    "Shonen Adventures CC/Miscellanous/Overall References.md",
+    "Shonen Adventures CC/Miscellanous/Progression.md",
+    "Shonen Adventures CC/Miscellanous/Open Field.md",
+    "Shonen Adventures CC/Miscellanous/Missions.md",
+    "Shonen Adventures CC/Miscellanous/Memories.md",
+    "Shonen Adventures CC/Miscellanous/Main-Lore.md",
+    "Shonen Adventures CC/Miscellanous/Level.md",
+    "Shonen Adventures CC/Miscellanous/Hospitals.md",
+    "Shonen Adventures CC/Miscellanous/Equipments.md",
+    "Shonen Adventures CC/Miscellanous/Dimension Breaks.md",
+    "Shonen Adventures CC/Miscellanous/Dimensions.md",
+    "Shonen Adventures CC/Miscellanous/Core.md",
+    "Shonen Adventures CC/Miscellanous/Clans.md",
+    "Shonen Adventures CC/Miscellanous/Charms.md",
+    "Shonen Adventures CC/Miscellanous/Bridge or Markets.md",
+    "Shonen Adventures CC/Miscellanous/A_Certain_High_School_-_Outside.webp",
+    "Shonen Adventures CC/Images/Pasted image 20250815211308.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815211528.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815211342.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815201002.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815200935.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815200848.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815195324.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815194932.png",
+    "Shonen Adventures CC/Images/Pasted image 20250815194924.png",
+    "Shonen Adventures CC/Shonen Roadmap CC.canvas",
+    "Shonen Adventures CC/Miscellanous",
+    "Shonen Adventures CC/Images",
+    "Shonen Adventures CC/DImensions",
+    "Shonen Adventures CC",
+    "Shonen Adventures/Character/Memory",
+    "Shonen Adventures/Character/Equipment",
+    "Shonen Adventures/NPCs",
+    "Shonen Adventures/Skilltree",
+    "Shonen Adventures/Index",
+    "Shonen Adventures/Clans",
+    "World Map/Untitled.canvas",
+    "Shonen Adventures CC 1/World Map.canvas",
+    "Shonen Adventures CC 1/Shonen Roadmap CC.canvas",
+    "Shonen Adventures/Skilltree/Speed.canvas",
+    "Untitled 1.canvas",
+    "Untitled 3.canvas",
+    "Untitled 2.canvas",
+    "Shonen Adventures/Untitled.canvas"
+  ]
+}

@@ -1,0 +1,12 @@
+/* Obsidian Canvas: make grid dots darker/bigger */
+.workspace-leaf-content[data-type="canvas"] .canvas-wrapper,
+.workspace-leaf-content[data-type="canvas"] .canvas-background,
+.view-content.canvas .canvas-background,
+.canvas .canvas-background {
+  background-size: 22px 22px !important;            /* spacing */
+  background-image: radial-gradient(
+    circle,
+    rgba(0,0,0,0.5) 1.6px,                           /* dot color & size */
+    transparent 1.6px
+  ) !important;
+}

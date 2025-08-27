@@ -1,0 +1,8 @@
+- Affinity System [Rocxy]
+- Finish Affinity/Skilltree Skills [Aux & Sam]
+- Finish remaining Clan skills [Aux & Sam]
+- Setup Dimensions and Dimensions Break [Rocxy]
+- Setup means to get Ranks and Level [Rocxy]
+- Missions [Rocxy]
+- Quests [Rocxy]
+- Check scripts on client, where the issue is in FPS (For example movement bug)

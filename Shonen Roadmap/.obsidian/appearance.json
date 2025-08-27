@@ -1,0 +1,10 @@
+{
+  "theme": "moonstone",
+  "baseFontSize": 15,
+  "enabledCssSnippets": [],
+  "accentColor": "#6600ff",
+  "nativeMenus": false,
+  "cssTheme": "AnuPpuccin",
+  "baseFontSizeAction": true,
+  "showRibbon": false
+}

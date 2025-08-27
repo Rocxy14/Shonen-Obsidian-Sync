@@ -1,0 +1,24 @@
+/* Canvas text scales with zoom — base 16px times the current zoom */
+:root{
+    --canvas-zoom: 1;          /* set by JS */
+    --canvas-base-font: 16px;  /* tweak to taste */
+  }
+  
+  .canvas .canvas-node-container,
+  .canvas .canvas-card,
+  .canvas .canvas-card-title,
+  .canvas .markdown-preview-view {
+    font-size: clamp(10px, calc(var(--canvas-base-font) * var(--canvas-zoom)), 48px) !important;
+    line-height: calc(1.3 * var(--canvas-zoom)) !important;
+  }
+  
+  .canvas .canvas-card {
+    padding: calc(8px * var(--canvas-zoom)) !important;
+  }
+  
+  /* Optional: keep borders/connection lines feeling proportional */
+  .canvas .canvas-card, .canvas .canvas-edges {
+    --canvas-border-w: max(1px, calc(1px * var(--canvas-zoom)));
+    border-width: var(--canvas-border-w) !important;
+  }
+  

@@ -1,0 +1,1 @@
+Players spawn in with a Clan, giving them unique memories only accessable from said clan

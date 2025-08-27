@@ -1,0 +1,1 @@
+Generalized name for Skills. You can obtain Memories through various means

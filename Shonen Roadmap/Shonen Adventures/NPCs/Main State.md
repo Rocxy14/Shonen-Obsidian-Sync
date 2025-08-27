@@ -1,0 +1,3 @@
+#NPC
+
+Should be Idle

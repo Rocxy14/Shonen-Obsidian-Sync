@@ -1,0 +1,1 @@
+Players level up by doing various tasks, like missions / raids (...). For each level you get 5 Skill Points that you can invest. Base Maximum level is 300.

@@ -1,0 +1,1 @@
+Players can accept missions on each dimension, giving rewards upon completion. Most likely accessable through a board, which returns an UI full of selections

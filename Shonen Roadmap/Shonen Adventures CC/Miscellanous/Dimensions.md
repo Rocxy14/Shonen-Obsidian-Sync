@@ -1,0 +1,1 @@
+Worlds that anyone can travel to after unlocking them (First dimension being unlocked by their faction leader, rest could be obtained from said dimension)

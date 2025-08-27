@@ -1,0 +1,4 @@
+For my roblox game called S:A, i want the main map to be Academy city from Index / Railgun: 
+- There should be places of interests, meaning for example a mall where you can buy clothes / food, parks or markets. Ingeneral places where alot of people would gather. 
+- Instead of huge open areas or streets, the city should have alot of dense passage ways, since on Roblox, you can't really add interactive NPCs without it being performance heavy and if people stand on an open area where theres barely anyone around, it feels lifeless. Hence why dense passageways most of the time would be the way 
+- At all cost, avoid making the city too flat. It will seem monotone and boring, always make sure to add elevation or things that wouldn't make wheever u travel to monotone
